@@ -23,4 +23,14 @@ La liste pour orienter les contributions est disponible [dans un Google Sheet](h
 
 Pour plus d'information, n'hésitez pas à créer [une issue](https://github.com/mes-aides/simulateur/issues/new), nous contacter par [email](equipe@mes-aides.org) ou sur le Slack où vous avez trouvez le lien vers cette page.
 
+# Par où commencer ?
+
+1. Accéder à la liste
+2. Choisir une ligne
+3. Recueillir les informations et les indiquer dans le tableau
+4. Répéter 2. et 3.
+
+
+
+
 Merci !
