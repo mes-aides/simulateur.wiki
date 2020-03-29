@@ -12,10 +12,10 @@ Il en existe grosso modo 1 par département dans le cadre des Fonds de Solidarit
   - Lien vers un logo (plutôt carré) du département ou de la métropole responsable du dispositif
 - Ajout au moteur de calculs
   - Prise en compte des critères d'éligibilité géographique (Code Insee de la commune de résidence)
-  - cf. XXX
+  - Cela se fait via un copier-coller global depuis le fichier Google Sheet
 - Ajout dans le simulateur
   - Ajout des informations textuelles, logo et lien vers le moteur de calculs
-  - cf. XXX
+  - Cela se fait via un copier-coller global depuis le fichier Google Sheet
 
 Dans un second temps, il sera important d'ajouter les autres critères d'éligibilité (ressources financières, etc.).
 
