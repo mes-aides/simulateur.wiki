@@ -1,4 +1,4 @@
-# Contribuer à partir de 5 minutes de temps disponible :)
+# Contribuez à partir de 5 minutes de temps disponible :)
 
 Pour le moment, les aides mises en place par le gouvernement pour gérer la crise sanitaire du COVID19 sont **principalement à destination des entreprises**.
 
