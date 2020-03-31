@@ -1,36 +1,32 @@
-Pour le moment, les aides mises en place par le gouvernement pour gérer la crise sanitaire du COVID19 sont à destination des entreprises.
+# Contribuer à partir de 5 minutes de temps disponible :)
 
-Avec le confinement, on peut craindre que de nombreuses familles dont les ressources financières sont au plus juste passent dans des situations de précarité dans les prochaines semaines.
+Pour le moment, les aides mises en place par le gouvernement pour gérer la crise sanitaire du COVID19 sont **principalement à destination des entreprises**.
 
-Nous cherchons à ajouter le plus rapidement possible les aides au maintien dans un logement.
+Avec le confinement, on peut craindre que de **nombreuses familles** dont les ressources financières sont au plus juste passent dans des **situations de précarité** dans les prochaines semaines.
 
-Il en existe grosso modo 1 par département dans le cadre des Fonds de Solidarité Logement.
+Nous cherchons à ajouter le plus rapidement possible les aides au **maintien dans un logement**. Il s'agit principalement de **consolider** les informations disponibles sur divers sites institutionnels.
 
-- Recueil des informations
-  - Lien vers une page d'informations
-  - Lien vers le début d'une demande (formulaire PDF, démarche en ligne, instructions)
-  - Lien vers un logo (plutôt carré) du département ou de la métropole responsable du dispositif
-- Ajout au moteur de calculs
-  - Prise en compte des critères d'éligibilité géographique (Code Insee de la commune de résidence)
-  - Cela se fait via un copier-coller global depuis le fichier Google Sheet
-- Ajout dans le simulateur
-  - Ajout des informations textuelles, logo et lien vers le moteur de calculs
-  - Cela se fait via un copier-coller global depuis le fichier Google Sheet
+En effet, il en existe grosso modo **une aide par département** généralement mise en place dans le cadre des Fonds de Solidarité Logement.
+
+## Par où commencer ?
+
+1. Ouvrir le [Google Sheet](https://docs.google.com/spreadsheets/d/18FZfJQLClA_r7H35gvLaJ1U7Gl1SCOuPJNVWozDKzrc/edit#gid=0)
+2. Accéder à la liste (onglet Liste)
+3. Choisir une ligne pour laquelle la colonne « Pris (1) » est encore vide.
+4. Y indiquer ces initiales
+5. Ajouter un lien vers une page institutionnelle avec les informations pertinentes dans la colonne « Page d'information (2) »
+6. S'il existe, ajouter un lien vers le « Formulaire PDF (3) »
+7. S'il existe, ajouter un lien vers le « Formulaire en ligne (téléservice) (4) »
+8. S'il existe, ajouter un lien vers les « Instructions (5) »
+9. Afin d'éditorialiser un minimum le contenu généré, il est intéressant d'avoir le logo du département en question. À indiquer dans la colonne « Lien logo (6) »
+10. En cas de difficulté quelconque, un commentaire peut être ajouté dans la colonne « Commentaires (7) »
+
+Une fois ces information recueillies, elles peuvent être manipulées (cf colonne de droite dans le fichier) et
+- être ajouté au moteur de calculs https://github.com/openfisca/openfisca-france-local/pull/49
+- être ajouté au simulateur https://github.com/mes-aides/simulateur/pull/12
 
 Dans un second temps, il sera important d'ajouter les autres critères d'éligibilité (ressources financières, etc.).
 
-La liste pour orienter les contributions est disponible [dans un Google Sheet](https://docs.google.com/spreadsheets/d/18FZfJQLClA_r7H35gvLaJ1U7Gl1SCOuPJNVWozDKzrc/edit#gid=0).
-
 Pour plus d'information, n'hésitez pas à créer [une issue](https://github.com/mes-aides/simulateur/issues/new), nous contacter par [email](equipe@mes-aides.org) ou sur le Slack où vous avez trouvez le lien vers cette page.
-
-# Par où commencer ?
-
-1. Accéder à la liste
-2. Choisir une ligne
-3. Recueillir les informations et les indiquer dans le tableau
-4. Répéter 2. et 3.
-
-
-
 
 Merci !
