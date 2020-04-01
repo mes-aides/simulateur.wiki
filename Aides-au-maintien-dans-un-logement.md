@@ -20,10 +20,14 @@ En effet, il en existe grosso modo **une aide par département** généralement 
 8. S'il existe, ajouter **un** et un seul lien vers les « Instructions (5) »
 9. Afin d'éditorialiser un minimum le contenu généré, il est intéressant d'avoir le logo du département en question. À indiquer dans la colonne « Lien logo (6) »
 10. En cas de difficulté quelconque, un commentaire peut être ajouté dans la colonne « Commentaires (7) »
+11. Voilà c'est bon pour une contribution 🙂. Repartir à l'étape 3 pour continuer à contribuer.
 
-Une fois ces information recueillies, elles peuvent être manipulées (cf colonne de droite dans le fichier) et
-- être ajouté au moteur de calculs https://github.com/openfisca/openfisca-france-local/pull/49
-- être ajouté au simulateur https://github.com/mes-aides/simulateur/pull/12
+
+
+Régulièrement, une à deux fois par jour, nous récupérons les informations (cf colonne de droite dans le fichier) pour :
+- les ajouter au moteur de calculs https://github.com/openfisca/openfisca-france-local/pull/49
+- les ajouter au simulateur https://github.com/mes-aides/simulateur/pull/12
+
 
 Dans un second temps, il sera important d'ajouter les autres critères d'éligibilité (ressources financières, etc.).
 
