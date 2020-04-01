@@ -23,11 +23,13 @@ En effet, il en existe grosso modo **une aide par département** généralement 
 11. Voilà c'est bon pour une contribution 🙂. Repartir à l'étape 3 pour continuer à contribuer.
 
 
+## Comment utilisons-nous ces contributions ?
 
 Régulièrement, une à deux fois par jour, nous récupérons les informations (cf colonne de droite dans le fichier) pour :
 - les ajouter au moteur de calculs https://github.com/openfisca/openfisca-france-local/pull/49
 - les ajouter au simulateur https://github.com/mes-aides/simulateur/pull/12
 
+## Et après ?
 
 Dans un second temps, il sera important d'ajouter les autres critères d'éligibilité (ressources financières, etc.).
 
