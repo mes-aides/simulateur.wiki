@@ -14,10 +14,10 @@ En effet, il en existe grosso modo **une aide par département** généralement 
 2. Accéder à la liste (onglet Liste)
 3. Choisir une ligne pour laquelle la colonne « Pris (1) » est encore vide.
 4. Y indiquer ces initiales
-5. Ajouter un lien vers une page institutionnelle avec les informations pertinentes dans la colonne « Page d'information (2) »
-6. S'il existe, ajouter un lien vers le « Formulaire PDF (3) »
-7. S'il existe, ajouter un lien vers le « Formulaire en ligne (téléservice) (4) »
-8. S'il existe, ajouter un lien vers les « Instructions (5) »
+5. Ajouter **un** et un seul lien vers une page institutionnelle avec les informations pertinentes dans la colonne « Page d'information (2) »
+6. S'il existe, ajouter **un** et un seul lien vers le « Formulaire PDF (3) »
+7. S'il existe, ajouter **un** et un seul lien vers le « Formulaire en ligne (téléservice) (4) »
+8. S'il existe, ajouter **un** et un seul lien vers les « Instructions (5) »
 9. Afin d'éditorialiser un minimum le contenu généré, il est intéressant d'avoir le logo du département en question. À indiquer dans la colonne « Lien logo (6) »
 10. En cas de difficulté quelconque, un commentaire peut être ajouté dans la colonne « Commentaires (7) »
 
