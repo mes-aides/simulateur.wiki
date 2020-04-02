@@ -18,7 +18,7 @@ En effet, il en existe grosso modo **une aide par département** généralement 
 6. S'il existe, ajouter **un** et un seul lien vers le « Formulaire PDF (3) »
 7. S'il existe, ajouter **un** et un seul lien vers le « Formulaire en ligne (téléservice) (4) »
 8. S'il existe, ajouter **un** et un seul lien vers les « Instructions (5) »
-9. Afin d'éditorialiser un minimum le contenu généré, il est intéressant d'avoir le logo du département en question. À indiquer dans la colonne « Lien logo (6) »
+9. Afin d'éditorialiser un minimum le contenu généré, il est intéressant d'avoir le logo du département en question. Un lien vers la page décrivant la charte graphique est apprécié. À défaut, un lien vers un logo. À indiquer dans la colonne « Lien logo (6) »
 10. En cas de difficulté quelconque, un commentaire peut être ajouté dans la colonne « Commentaires (7) »
 11. Voilà c'est bon pour une contribution 🙂. Repartir à l'étape 3 pour continuer à contribuer.
 
